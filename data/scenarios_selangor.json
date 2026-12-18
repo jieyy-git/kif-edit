@@ -1,0 +1,436 @@
+{
+  "state": "Selangor",
+  "authority": "JAIS",
+  "mazhab": "Syafi'i",
+  "version": "0.1-draft",
+  "sources": {
+    "kkm-covid": {
+      "title": "Pengendalian jenazah COVID-19",
+      "publisher": "Kementerian Kesihatan Malaysia (KKM)",
+      "url": "",
+      "note": "Jenazah Muslim yang disahkan COVID-19 tidak dimandikan dengan air; tayammum di atas beg jenazah paling luar; keluarga tidak boleh membuka keranda atau beg yang dimeterai."
+    },
+    "kkm-sop-hmi": {
+      "title": "SOP pengurusan jenazah Muslim di hospital (HMI)",
+      "publisher": "Kementerian Kesihatan Malaysia (KKM)",
+      "url": "",
+      "note": "Prosedur hospital bagi jenazah Muslim."
+    },
+    "moh-postmortem": {
+      "title": "Etika bedah siasat dalam Islam",
+      "publisher": "Kementerian Kesihatan Malaysia (KKM)",
+      "url": "",
+      "note": "Kematian akibat kebakaran disenaraikan antara kes yang memerlukan bedah siasat."
+    },
+    "bernama-tayammum": {
+      "title": "Tayammum bagi jenazah dalam keadaan tidak sempurna",
+      "publisher": "Bernama (panduan mufti)",
+      "url": "",
+      "note": "Tayammum antara kaedah bagi jenazah yang tidak dapat dimandikan."
+    },
+    "news-dna-2025": {
+      "title": "Laporan kes: pengecaman DNA mangsa kebakaran",
+      "publisher": "Utusan Malaysia (Feb 2025), Sinar Harian",
+      "url": "",
+      "note": "Laporan berita kes tertentu, bukan prosedur rasmi. Gantikan dengan sumber forensik rasmi."
+    }
+  },
+  "scenarios": [
+    {
+      "id": "A",
+      "short": "A. Di rumah",
+      "title": "Kematian semula jadi di rumah",
+      "teaser": "Datuk meninggal dunia di rumah, jam 3 pagi.",
+      "intro": "Jam 3 pagi. Anda terjaga kerana ibu memanggil dari bilik Datuk. Datuk, 78 tahun, tidak bernafas dan tidak memberi respons. Ibu memandang anda: \"Apa kita nak buat?\"",
+      "steps": [
+        {
+          "id": "A1",
+          "question": "Siapa yang anda hubungi dahulu?",
+          "choices": [
+            {"id": "a", "text": "Hubungi 999 atau klinik/doktor untuk mengesahkan kematian", "type": "tepat"},
+            {"id": "b", "text": "Telefon semua saudara-mara dahulu", "type": "kurang_tepat"},
+            {"id": "c", "text": "Terus hubungi masjid untuk memandikan jenazah", "type": "silap"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Kematian perlu disahkan oleh pihak berkuasa perubatan sebelum urusan lain boleh bermula.",
+            "kurang_tepat": "Boleh, tetapi saudara-mara boleh dimaklumkan kemudian. Pengesahan kematian datang dahulu supaya urusan tidak tertangguh.",
+            "silap": "Dalam situasi sebenar, pengurusan jenazah tidak boleh bermula sebelum kematian disahkan dan dilaporkan. Pihak masjid juga akan bertanya tentang pengesahan ini."
+          },
+          "correct_step": "Dapatkan pengesahan kematian daripada pihak perubatan (999, klinik atau doktor).",
+          "checklist_item": "Hubungi 999 atau doktor untuk mengesahkan kematian",
+          "source_ids": [],
+          "reviewer": "",
+          "status": "draft"
+        },
+        {
+          "id": "A2",
+          "question": "Kematian telah disahkan. Di mana kematian di rumah perlu dilaporkan?",
+          "choices": [
+            {"id": "a", "text": "Balai polis berhampiran, untuk mendapatkan permit pengebumian", "type": "tepat"},
+            {"id": "b", "text": "Tunggu hingga selepas pengebumian, baru lapor", "type": "silap"},
+            {"id": "c", "text": "Minta ketua kariah uruskan laporan bagi pihak keluarga", "type": "kurang_tepat"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Laporan dibuat terlebih dahulu supaya dokumen yang diperlukan untuk pengebumian dapat dikeluarkan.",
+            "kurang_tepat": "Ada kariah yang membantu, tetapi waris yang memegang tanggungjawab ini. Jika menunggu kariah, urusan mungkin tertangguh.",
+            "silap": "Dalam situasi sebenar, pengebumian tanpa laporan dan permit boleh menimbulkan masalah undang-undang dan pendaftaran kematian."
+          },
+          "correct_step": "Laporkan kematian kepada pihak berkuasa yang berkenaan dan dapatkan permit pengebumian sebelum pengebumian.",
+          "checklist_item": "Laporkan kematian dan dapatkan permit pengebumian",
+          "source_ids": [],
+          "reviewer": "",
+          "status": "draft"
+        },
+        {
+          "id": "A3",
+          "question": "Dokumen apakah yang perlu anda sediakan?",
+          "choices": [
+            {"id": "a", "text": "MyKad arwah dan MyKad waris yang membuat laporan", "type": "tepat"},
+            {"id": "b", "text": "Tiada dokumen diperlukan", "type": "silap"},
+            {"id": "c", "text": "Cari dokumen selepas pengebumian", "type": "kurang_tepat"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Sediakan dokumen pengenalan supaya laporan dan pendaftaran berjalan lancar.",
+            "kurang_tepat": "Boleh, tetapi tanpa dokumen semasa laporan, anda mungkin perlu berulang-alik.",
+            "silap": "Dalam situasi sebenar, laporan dan pendaftaran kematian memerlukan dokumen pengenalan arwah dan waris."
+          },
+          "correct_step": "Sediakan MyKad arwah dan MyKad waris sebelum membuat laporan.",
+          "checklist_item": "Sediakan MyKad arwah dan MyKad waris",
+          "source_ids": [],
+          "reviewer": "",
+          "status": "draft"
+        },
+        {
+          "id": "A4",
+          "question": "Bilakah anda menghubungi ketua kariah atau khairat kematian?",
+          "choices": [
+            {"id": "a", "text": "Seawal mungkin, selari dengan urusan laporan", "type": "tepat"},
+            {"id": "b", "text": "Selepas semua dokumen siap", "type": "kurang_tepat"},
+            {"id": "c", "text": "Tidak perlu, keluarga boleh uruskan sendiri tanpa memaklumkan sesiapa", "type": "silap"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Kariah boleh mula menyusun mandi, kafan, solat dan liang lahad sementara anda menguruskan laporan.",
+            "kurang_tepat": "Boleh, tetapi memaklumkan awal memberi masa kepada kariah untuk bersedia dan mempercepat pengebumian.",
+            "silap": "Pengurusan jenazah ialah fardhu kifayah. Kariah dan khairat kematian membantu memastikan ia sempurna dan menyediakan tanah perkuburan."
+          },
+          "correct_step": "Maklumkan ketua kariah atau khairat kematian seawal mungkin.",
+          "checklist_item": "Maklumkan ketua kariah / khairat kematian",
+          "source_ids": [],
+          "reviewer": "",
+          "status": "draft"
+        },
+        {
+          "id": "A5",
+          "question": "Bolehkah ahli keluarga membantu memandikan dan mengkafankan Datuk?",
+          "choices": [
+            {"id": "a", "text": "Ya, bersama petugas jenazah, dengan mandi biasa menggunakan air", "type": "tepat"},
+            {"id": "b", "text": "Tidak, hanya petugas masjid dibenarkan", "type": "kurang_tepat"},
+            {"id": "c", "text": "Tayammum sahaja sudah memadai", "type": "silap"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Bagi kematian biasa, jenazah dimandikan dengan air dan keluarga boleh membantu.",
+            "kurang_tepat": "Petugas jenazah memimpin, tetapi ahli keluarga terdekat yang sejantina boleh membantu.",
+            "silap": "Tayammum hanya bagi jenazah yang tidak dapat dimandikan. Bagi kematian biasa, mandi dengan air diperlukan."
+          },
+          "correct_step": "Mandikan jenazah dengan air seperti biasa; keluarga boleh membantu bersama petugas jenazah.",
+          "checklist_item": "Bantu urusan mandi dan kafan bersama petugas jenazah",
+          "source_ids": [],
+          "reviewer": "",
+          "status": "draft"
+        },
+        {
+          "id": "A6",
+          "question": "Jenazah telah dikafankan. Apa seterusnya?",
+          "choices": [
+            {"id": "a", "text": "Solat jenazah, kemudian pengebumian di tanah perkuburan yang disusun kariah", "type": "tepat"},
+            {"id": "b", "text": "Tangguhkan beberapa hari supaya semua saudara sempat datang", "type": "silap"},
+            {"id": "c", "text": "Kebumikan dahulu, solat jenazah kemudian", "type": "kurang_tepat"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Solat jenazah dahulu, kemudian pengebumian dengan segera.",
+            "kurang_tepat": "Solat jenazah disempurnakan sebelum pengebumian selagi boleh.",
+            "silap": "Pengebumian disegerakan. Menangguhkan untuk menunggu saudara tidak digalakkan."
+          },
+          "correct_step": "Solat jenazah, kemudian pengebumian dengan segera.",
+          "checklist_item": "Solat jenazah dan pengebumian disegerakan",
+          "source_ids": [],
+          "reviewer": "",
+          "status": "draft"
+        }
+      ],
+      "compare": {
+        "who_first": "Keluarga, kemudian kariah masjid",
+        "reporting": "Sahkan dan laporkan kematian (prosedur Selangor: perlu disahkan)",
+        "identification": "Dikenali oleh keluarga",
+        "mandi": "Mandi biasa dengan air",
+        "family_can": "Boleh membantu mandi dan kafan"
+      }
+    },
+    {
+      "id": "B",
+      "short": "B. COVID-19",
+      "title": "Kematian akibat penyakit berjangkit (COVID-19)",
+      "teaser": "Hospital menelefon: ayah meninggal dunia akibat COVID-19.",
+      "intro": "Jam 11 malam. Hospital menelefon anda. Ayah, yang dirawat di wad COVID-19, telah meninggal dunia. Pegawai bertanya bagaimana keluarga mahu menguruskan jenazah.",
+      "steps": [
+        {
+          "id": "B1",
+          "question": "Siapa yang menguruskan jenazah ayah sekarang?",
+          "choices": [
+            {"id": "a", "text": "Pihak hospital, mengikut peraturan KKM", "type": "tepat"},
+            {"id": "b", "text": "Kariah masjid kampung kami", "type": "silap"},
+            {"id": "c", "text": "Keluarga, selepas berbincang dengan hospital", "type": "kurang_tepat"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Bagi kematian penyakit berjangkit, hospital mengendalikan jenazah di bawah peraturan KKM.",
+            "kurang_tepat": "Berbincang itu baik, tetapi keputusan pengendalian jenazah COVID-19 mengikut peraturan KKM, bukan pilihan keluarga.",
+            "silap": "Dalam situasi sebenar, kariah tidak mengambil alih jenazah COVID-19. Hospital mengendalikannya mengikut peraturan KKM."
+          },
+          "correct_step": "Pihak hospital mengendalikan jenazah mengikut peraturan KKM.",
+          "checklist_item": "Ikut arahan hospital (peraturan KKM)",
+          "source_ids": ["kkm-covid", "kkm-sop-hmi"],
+          "reviewer": "",
+          "status": "draft"
+        },
+        {
+          "id": "B2",
+          "question": "Bolehkah anda membawa jenazah pulang ke rumah untuk dimandikan?",
+          "choices": [
+            {"id": "a", "text": "Tidak. Jenazah dilepaskan dalam keadaan dimeterai", "type": "tepat"},
+            {"id": "b", "text": "Ya, jika kami memakai sarung tangan", "type": "silap"},
+            {"id": "c", "text": "Tanya hospital sama ada boleh dikecualikan", "type": "kurang_tepat"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Jenazah COVID-19 dilepaskan dalam keadaan dimeterai oleh hospital.",
+            "kurang_tepat": "Bertanya tidak salah, tetapi peraturannya jelas: jenazah dilepaskan dimeterai dan tidak dimandikan di rumah.",
+            "silap": "Dalam situasi sebenar, jenazah tidak dibawa pulang untuk dimandikan. Ini untuk melindungi keluarga dan orang ramai."
+          },
+          "correct_step": "Jenazah dilepaskan oleh hospital dalam keadaan dimeterai; tidak dibawa pulang untuk dimandikan.",
+          "checklist_item": "Jangan rancang mandi di rumah; jenazah dilepaskan dimeterai",
+          "source_ids": ["kkm-covid"],
+          "reviewer": "",
+          "status": "draft"
+        },
+        {
+          "id": "B3",
+          "question": "Bolehkah anda membuka beg jenazah untuk melihat ayah buat kali terakhir?",
+          "choices": [
+            {"id": "a", "text": "Tidak. Beg dan keranda yang dimeterai tidak boleh dibuka", "type": "tepat"},
+            {"id": "b", "text": "Minta izin pegawai hospital untuk buka sebentar", "type": "kurang_tepat"},
+            {"id": "c", "text": "Ya, buka sebentar di tanah perkuburan", "type": "silap"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Keluarga tidak boleh membuka keranda atau beg jenazah yang dimeterai.",
+            "kurang_tepat": "Perasaan ini sangat difahami, tetapi peraturan KKM tidak membenarkan beg atau keranda dimeterai dibuka.",
+            "silap": "Dalam situasi sebenar, membuka beg yang dimeterai melanggar peraturan KKM dan boleh mendedahkan keluarga kepada jangkitan."
+          },
+          "correct_step": "Keluarga tidak membuka beg jenazah atau keranda yang dimeterai.",
+          "checklist_item": "Jangan buka beg jenazah atau keranda yang dimeterai",
+          "source_ids": ["kkm-covid"],
+          "reviewer": "",
+          "status": "draft"
+        },
+        {
+          "id": "B4",
+          "question": "Jenazah tidak dimandikan dengan air. Apa yang menggantikan mandi?",
+          "choices": [
+            {"id": "a", "text": "Tayammum di atas beg jenazah paling luar", "type": "tepat"},
+            {"id": "b", "text": "Tiada apa-apa, terus dikebumikan", "type": "silap"},
+            {"id": "c", "text": "Renjis air sedikit pada beg", "type": "kurang_tepat"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Tayammum dilakukan di atas beg jenazah paling luar.",
+            "kurang_tepat": "Mandi dengan air diganti sepenuhnya. Kaedah yang ditetapkan ialah tayammum di atas beg paling luar.",
+            "silap": "Jenazah tetap diuruskan. Mandi diganti dengan tayammum di atas beg jenazah paling luar."
+          },
+          "correct_step": "Tayammum di atas beg jenazah paling luar, menggantikan mandi dengan air.",
+          "checklist_item": "Tayammum di atas beg jenazah paling luar",
+          "source_ids": ["kkm-covid"],
+          "reviewer": "",
+          "status": "draft"
+        },
+        {
+          "id": "B5",
+          "question": "Bagaimana dengan solat jenazah dan pengebumian?",
+          "choices": [
+            {"id": "a", "text": "Ikut arahan hospital tentang solat dan pengebumian", "type": "tepat"},
+            {"id": "b", "text": "Adakan solat besar-besaran di masjid dengan keranda dibuka", "type": "silap"},
+            {"id": "c", "text": "Rancang sendiri, maklumkan hospital kemudian", "type": "kurang_tepat"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Solat jenazah dan pengebumian mengikut arahan hospital.",
+            "kurang_tepat": "Rancangan keluarga perlu selari dengan arahan hospital dahulu, supaya tidak berlaku kelewatan.",
+            "silap": "Dalam situasi sebenar, keranda dimeterai tidak dibuka dan perhimpunan mengikut arahan hospital."
+          },
+          "correct_step": "Solat jenazah dan pengebumian mengikut arahan hospital (butiran perlu disahkan).",
+          "checklist_item": "Solat dan pengebumian mengikut arahan hospital",
+          "source_ids": ["kkm-sop-hmi"],
+          "reviewer": "",
+          "status": "draft"
+        }
+      ],
+      "compare": {
+        "who_first": "Hospital, di bawah peraturan KKM",
+        "reporting": "Hospital mengendalikan jenazah; dilepaskan dimeterai",
+        "identification": "Dikenali oleh hospital",
+        "mandi": "Tiada mandi dengan air; tayammum di atas beg paling luar",
+        "family_can": "Tidak boleh membuka beg jenazah atau keranda yang dimeterai"
+      }
+    },
+    {
+      "id": "C",
+      "short": "C. Kebakaran",
+      "title": "Kematian akibat kebakaran (jenazah rentung)",
+      "teaser": "Rumah pakcik terbakar. Jenazahnya rentung.",
+      "intro": "Petang Sabtu. Jiran menelefon: rumah pakcik anda terbakar. Bomba telah memadamkan api, dan pakcik ditemui meninggal dunia. Jenazahnya rentung.",
+      "steps": [
+        {
+          "id": "C1",
+          "question": "Siapa yang mengambil alih di tempat kejadian?",
+          "choices": [
+            {"id": "a", "text": "Bomba dan polis, kemudian unit forensik hospital", "type": "tepat"},
+            {"id": "b", "text": "Keluarga terus membawa jenazah ke masjid", "type": "silap"},
+            {"id": "c", "text": "Tunggu kariah datang untuk berbincang", "type": "kurang_tepat"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Kematian akibat kebakaran dikendalikan oleh bomba dan polis, kemudian unit forensik.",
+            "kurang_tepat": "Kariah boleh dimaklumkan, tetapi pada peringkat ini jenazah di bawah kawalan bomba dan polis.",
+            "silap": "Dalam situasi sebenar, jenazah tidak boleh dialihkan oleh keluarga. Ia kes polis dan dibawa ke unit forensik."
+          },
+          "correct_step": "Bomba dan polis mengambil alih, kemudian jenazah dibawa ke unit forensik hospital.",
+          "checklist_item": "Biarkan bomba dan polis mengendalikan tempat kejadian",
+          "source_ids": [],
+          "reviewer": "",
+          "status": "draft"
+        },
+        {
+          "id": "C2",
+          "question": "Ke mana jenazah dibawa?",
+          "choices": [
+            {"id": "a", "text": "Unit forensik hospital untuk bedah siasat", "type": "tepat"},
+            {"id": "b", "text": "Terus ke tanah perkuburan", "type": "silap"},
+            {"id": "c", "text": "Rumah saudara terdekat", "type": "kurang_tepat"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Kematian akibat kebakaran antara kes yang memerlukan bedah siasat.",
+            "kurang_tepat": "Jenazah tidak diserahkan kepada keluarga pada peringkat ini. Ia dibawa ke unit forensik dahulu.",
+            "silap": "Dalam situasi sebenar, jenazah perlu melalui bedah siasat di unit forensik sebelum boleh dikebumikan."
+          },
+          "correct_step": "Jenazah dibawa ke unit forensik hospital untuk bedah siasat.",
+          "checklist_item": "Jenazah ke unit forensik untuk bedah siasat",
+          "source_ids": ["moh-postmortem"],
+          "reviewer": "",
+          "status": "draft"
+        },
+        {
+          "id": "C3",
+          "question": "Kenapa keluarga tidak boleh menuntut jenazah dengan segera?",
+          "choices": [
+            {"id": "a", "text": "Pengecaman mungkin memerlukan padanan DNA, yang boleh mengambil beberapa hari", "type": "tepat"},
+            {"id": "b", "text": "Hospital sengaja melambatkan", "type": "silap"},
+            {"id": "c", "text": "Kerana menunggu kariah", "type": "kurang_tepat"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Bila jenazah sukar dicam, padanan DNA mungkin diperlukan sebelum pelepasan.",
+            "kurang_tepat": "Kariah tidak menentukan masa pelepasan. Proses pengecaman dan bedah siasat yang menentukannya.",
+            "silap": "Kelewatan ini kerana proses pengecaman. Ahli keluarga mungkin diminta memberi sampel DNA."
+          },
+          "correct_step": "Pengecaman jenazah yang rentung mungkin memerlukan padanan DNA sebelum dilepaskan.",
+          "checklist_item": "Bersedia untuk proses pengecaman (mungkin DNA)",
+          "source_ids": ["news-dna-2025"],
+          "reviewer": "",
+          "status": "draft"
+        },
+        {
+          "id": "C4",
+          "question": "Jenazah tidak dapat dimandikan. Apakah kaedahnya?",
+          "choices": [
+            {"id": "a", "text": "Tayammum, dan sahkan setiap kes dengan ustaz", "type": "tepat"},
+            {"id": "b", "text": "Tetap mandikan dengan air seperti biasa", "type": "silap"},
+            {"id": "c", "text": "Kebumikan tanpa sebarang penyucian", "type": "kurang_tepat"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Tayammum antara kaedah bagi jenazah yang tidak dapat dimandikan. Rujuk ustaz bagi setiap kes.",
+            "kurang_tepat": "Jenazah tetap disucikan. Bagi jenazah yang tidak dapat dimandikan, kaedahnya tayammum.",
+            "silap": "Jenazah rentung mungkin tidak dapat dimandikan tanpa merosakkannya. Rujuk ustaz tentang tayammum."
+          },
+          "correct_step": "Tayammum bagi jenazah yang tidak dapat dimandikan; sahkan setiap kes dengan ustaz.",
+          "checklist_item": "Rujuk ustaz: tayammum jika jenazah tidak dapat dimandikan",
+          "source_ids": ["bernama-tayammum"],
+          "reviewer": "",
+          "status": "draft"
+        },
+        {
+          "id": "C5",
+          "question": "Di mana dan bila jenazah dituntut?",
+          "choices": [
+            {"id": "a", "text": "Di unit forensik hospital, selepas pelepasan", "type": "tepat"},
+            {"id": "b", "text": "Di balai bomba, pada hari kejadian", "type": "silap"},
+            {"id": "c", "text": "Di balai polis, selepas laporan dibuat", "type": "kurang_tepat"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Jenazah dituntut di unit forensik selepas dilepaskan.",
+            "kurang_tepat": "Laporan polis penting, tetapi jenazah dituntut di unit forensik hospital.",
+            "silap": "Dalam situasi sebenar, jenazah berada di unit forensik, bukan di balai bomba."
+          },
+          "correct_step": "Tuntut jenazah di unit forensik hospital selepas pelepasan.",
+          "checklist_item": "Tuntut jenazah di unit forensik selepas pelepasan",
+          "source_ids": ["news-dna-2025"],
+          "reviewer": "",
+          "status": "draft"
+        },
+        {
+          "id": "C6",
+          "question": "Jenazah telah dilepaskan. Apa seterusnya?",
+          "choices": [
+            {"id": "a", "text": "Maklumkan kariah dan teruskan kafan, solat dan pengebumian", "type": "tepat"},
+            {"id": "b", "text": "Tangguh pengebumian seminggu", "type": "silap"},
+            {"id": "c", "text": "Tunggu hospital uruskan semuanya", "type": "kurang_tepat"}
+          ],
+          "feedback": {
+            "tepat": "Langkah yang tepat. Selepas pelepasan, urusan kafan, solat dan pengebumian diteruskan.",
+            "kurang_tepat": "Hospital melepaskan jenazah; urusan seterusnya kembali kepada keluarga dan kariah.",
+            "silap": "Pengebumian disegerakan selepas jenazah dilepaskan."
+          },
+          "correct_step": "Teruskan kafan, solat dan pengebumian selepas pelepasan (butiran perlu disahkan).",
+          "checklist_item": "Maklumkan kariah; teruskan kafan, solat, pengebumian",
+          "source_ids": [],
+          "reviewer": "",
+          "status": "draft"
+        }
+      ],
+      "compare": {
+        "who_first": "Bomba dan polis, kemudian unit forensik hospital",
+        "reporting": "Kes polis; bedah siasat di unit forensik",
+        "identification": "Selalunya perlu padanan DNA, boleh mengambil beberapa hari",
+        "mandi": "Tayammum jika tidak dapat dimandikan (sahkan dengan ustaz)",
+        "family_can": "Tunggu pelepasan forensik; tuntut di unit forensik"
+      }
+    }
+  ],
+  "awareness_cards": [
+    {
+      "id": "syahid",
+      "after_step": "A5",
+      "title": "Tahukah anda?",
+      "text": "Jenazah yang meninggal kerana lemas atau bersalin (syahid akhirat) diuruskan seperti biasa: dimandikan, dikafankan dan disolatkan.",
+      "source_ids": [],
+      "status": "draft"
+    },
+    {
+      "id": "keguguran",
+      "after_step": "C4",
+      "title": "Tahukah anda?",
+      "text": "Janin keguguran berusia 4 bulan atau lebih perlu dimandikan, dikafankan dan dikebumikan; solat bergantung pada tanda-tanda kehidupan.",
+      "source_ids": [],
+      "status": "draft"
+    }
+  ],
+  "readiness_check": [
+    {"q": "Jika ahli keluarga meninggal di rumah, siapa dihubungi dahulu?", "options": ["Doktor / 999 untuk pengesahan", "Masjid untuk mandi", "Saudara-mara"], "answer": 0},
+    {"q": "Bolehkah jenazah COVID-19 dimandikan dengan air?", "options": ["Ya", "Tidak, diganti dengan tayammum", "Bergantung kepada keluarga"], "answer": 1},
+    {"q": "Bolehkah keluarga membuka beg jenazah COVID-19 yang dimeterai?", "options": ["Ya, sebentar", "Tidak", "Dengan sarung tangan"], "answer": 1},
+    {"q": "Ke mana jenazah mangsa kebakaran dibawa dahulu?", "options": ["Masjid", "Rumah keluarga", "Unit forensik hospital"], "answer": 2},
+    {"q": "Kenapa jenazah rentung mungkin lambat dilepaskan?", "options": ["Pengecaman (mungkin DNA)", "Menunggu kariah", "Hari cuti"], "answer": 0}
+  ]
+}

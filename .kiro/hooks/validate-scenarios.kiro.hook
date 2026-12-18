@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Validate scenario sources on save",
+  "description": "When a scenario file is saved, check every step has a valid source, reviewer and status, and run the tests.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["data/scenarios_*.json"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A scenario file was saved. Run `python engine.py` and `python -m pytest -q`. Report every ERROR line and failing test by step id, and list draft steps that still need a source or reviewer. Do not edit the JSON content or weaken engine.validate(); only report. Religious content must never be generated."
+  }
+}

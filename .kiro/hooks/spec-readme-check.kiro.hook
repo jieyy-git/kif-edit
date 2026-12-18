@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "name": "Check code matches spec and update README",
+  "description": "Manual pre-submission check.",
+  "version": "1",
+  "when": { "type": "userTriggered" },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Compare app.py and engine.py with .kiro/specs/scenario-engine/requirements.md. List any requirement not implemented. Update README.md feature list and content status (count verified vs draft steps using engine.validate). Do not change scenario content."
+  }
+}
