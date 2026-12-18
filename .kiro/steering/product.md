@@ -4,7 +4,9 @@
 
 **Pain point:** "If someone in my family died tonight, I would not know what to do first, and I would have to wait for the kariah to tell me."
 
-**What Kifayah is:** a calm, branching simulation of the first 24 hours after a family death, for Selangor (JAIS), covering three situations: natural death at home, infectious-disease death (COVID-19), and fire death with the body rentung.
+**What Kifayah is:** a calm, branching simulation of the first 24 hours after a family death, for Selangor (JAIS), covering three situations: natural death at home, infectious-disease death (COVID-19 as the worked example), and fire death with the body rentung.
+
+**Source priority:** JAIS, JAKIM, KKM, state mufti offices and the official government portal first; peer-reviewed academic work next; news only as a labelled case example.
 
 **Tone rules**
 - It is a *simulasi*, never a "game". No lives, no timers, no "Game Over", no points shown as winning or losing, no sound effects, no emoji.

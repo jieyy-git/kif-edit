@@ -89,7 +89,7 @@ def source_tags(source_ids, status):
     html = ""
     for sid in source_ids:
         src = data["sources"][sid]
-        html += f'<span class="k-tag">Sumber: {src["publisher"]}</span>'
+        html += f'<span class="k-tag">{src["kind"].capitalize()}: {src["publisher"]}</span>'
     if not source_ids:
         html += '<span class="k-tag k-draft">Sumber belum ditambah</span>'
     if status == "draft":
@@ -198,7 +198,8 @@ def screen_feedback():
                      "akan ditambah dan disemak oleh ustaz sebelum dilancarkan.")
     for card in data.get("awareness_cards", []):
         if card["after_step"] == step["id"]:
-            st.info(f"**{card['title']}** {card['text']}  \n_(Draf – sumber Malaysia akan ditambah)_")
+            srcs = ", ".join(data["sources"][s]["publisher"] for s in card["source_ids"])
+            st.info(f"**{card['title']}** {card['text']}  \n_Sumber: {srcs}_")
     last = ss.step_index + 1 >= len(sc["steps"])
     st.button("Lihat keputusan" if last else "Teruskan", type="primary",
               width="stretch", on_click=next_step, args=(sc,))
@@ -241,18 +242,21 @@ def screen_compare():
 def screen_sources():
     st.button("← Pilih situasi", on_click=go, args=("pick",))
     st.header("Sumber rujukan")
-    st.caption("Setiap langkah mesti mempunyai sumber bertulis dan penyemak sebelum disahkan.")
+    st.caption(f"Setiap langkah mesti mempunyai sumber bertulis dan penyemak sebelum disahkan. "
+               f"Sumber disemak pada {data.get('sources_checked', '-')}. Keutamaan: JAIS, JAKIM, KKM, "
+               "jabatan mufti dan portal rasmi kerajaan; laporan berita hanya sebagai contoh kes.")
     for sid, src in data["sources"].items():
         used = [s["id"] for sc in data["scenarios"] for s in sc["steps"] if sid in s["source_ids"]]
         st.markdown(
             f'<div class="k-card"><b>{src["title"]}</b><br>'
-            f'<span class="k-muted">{src["publisher"]} · digunakan dalam {", ".join(used) or "-"}</span>'
-            f'<br>{src["note"]}</div>',
+            f'<span class="k-muted">{src["kind"].capitalize()} · {src["publisher"]} · '
+            f'digunakan dalam {", ".join(used) or "-"}</span>'
+            f'<br>{src["note"]}<br><a href="{src["url"]}" target="_blank">Buka sumber</a></div>',
             unsafe_allow_html=True,
         )
-    errs, warns = engine.validate(data)
-    drafts = sum(1 for w in warns)
-    total = sum(len(sc["steps"]) for sc in data["scenarios"])
+    steps = [s for sc in data["scenarios"] for s in sc["steps"]]
+    total = len(steps)
+    drafts = sum(1 for s in steps if s["status"] == "draft")
     st.markdown(f"**Status kandungan:** {total - drafts} / {total} langkah disahkan. "
                 "Langkah draf ditanda dengan jelas dalam simulasi.")
     footer()

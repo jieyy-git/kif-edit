@@ -14,7 +14,7 @@ A young Malaysian Muslim adult (about 20 to 35) who will probably become the fam
 
 ## How it works
 
-1. Pick a situation (Selangor): **A** natural death at home, **B** COVID-19 death in hospital, **C** fire death, body rentung.
+1. Pick a situation (Selangor): **A** natural death at home, **B** death from an infectious disease in hospital (COVID-19 as the worked example), **C** fire death, body rentung.
 2. Make 5 to 6 decisions. Every choice gets immediate feedback: the real-life consequence, the correct step and its source.
 3. A wrong choice never ends the run. No lives, no timer, no "Game Over".
 4. Finish with a **Tahap Kesediaan** (Bersedia / Hampir Bersedia / Perlu Belajar Lagi) and a checklist you can download.
@@ -32,7 +32,22 @@ ChatGPT can explain once, but it cannot make you practise, cannot show how the p
 - `engine.validate()` rejects any verified step without a known source or a named reviewer. Draft steps are shown in the app with a visible **Draf** tag.
 - Mazhab Syafi'i, as practised in Malaysia. Every screen says "Rujuk pegawai agama untuk kes khas."
 
-**Content status:** all steps are currently `draft` and awaiting review by an ustaz or khairat kematian officer. Scenario B is based on KKM COVID-19 guidance; scenario C draws on an MOH post-mortem guide, a mufti's guidance reported by Bernama and news reports; scenario A's Selangor reporting steps still need an official source (PDRM, JPN or JAIS).
+**Content status (sources checked 19 Dec 2026):** every step now cites a written source with a link. All steps stay `draft` until an ustaz, JAIS officer or khairat kematian committee signs off as reviewer.
+
+| Source | Publisher | Used for |
+| --- | --- | --- |
+| [Mengurus kematian](https://www.malaysia.gov.my/my/categories/kematian-pusaka/mengurus-kematian) | MyGOV (official government portal) | A: 999, police burial permit, JPN documents, contact mosque |
+| [JAIS statement on hastening burial](https://bernama.com/radio/news.php?id=2573848) | JAIS via Bernama, Jun 2026 | A, C: burial must be hastened; burial application form |
+| [GP Pengurusan Jenazah Orang Islam COVID-19](https://www.islam.gov.my/images/ePenerbitan/GP-PENGURUSAN-JENAZAH-ISLAM-COVID-19.pdf) | JAKIM, KKM, PMWP, JAWI (2020) | B: hospital role, tayammum, solat, burial |
+| [Handling the deceased of COVID-19](https://covid-19.moh.gov.my/semasa-kkm/122020/handling-the-deceased-of-covid-19-for-muslim-and-non-muslim-patients) | KKM | B: tayammum over outer bag, sealed bag not opened |
+| [Fatwa Bil. 21 Pengurusan Jenazah COVID-19](https://mufti.perak.gov.my/images/Fatwa%20tidak%20warta/21%20HUKUM%20DAN%20KAEDAH%20PENGURUSAN%20JENAZAH%20COVID-19.pdf) | Perak Fatwa Committee (2022) | B: mandi is the default; tayammum only when forensic risk assessment says so |
+| [Etika Bedah Siasat Menurut Islam](https://appshoshas.moh.gov.my/portal/images/pdf/panduan%20harian%20pdf%20hmi/Etika%20Bedah%20Siasat%20Menurut%20Islam.pdf) | KKM with JAKIM (2017) | C: fire deaths need post-mortem |
+| [Bayan Linnas 115: Fiqh Jenazah Kebakaran](https://www.muftiwp.gov.my/ms/artikel/bayan-linnas/665-bayan-linnas-siri-ke-115-fiqh-mati-kebakaran) | Federal Territory Mufti (PMWP) | A, C: mandi is the default; tayammum for severe burns |
+| [Irsyad Al-Fatwa 473](https://muftiwp.gov.my/en/artikel/irsyad-fatwa/irsyad-fatwa-umum-cat/4384-irsyad-al-fatwa-series-473-are-those-who-dies-due-to-the-covid-19-pandemic-considered-as-martyrs) | PMWP | Awareness card: syahid akhirat still washed and prayed over |
+| [Bayan Linnas 170](https://www.muftiwp.gov.my/ms/artikel/bayan-linnas/3180-bayan-linnas-siri-ke-170-anggota-tisu-dan-janin-orang-islam-hukum-pelupusannya) | PMWP | Awareness card: miscarriage |
+| [Jenazah lima beranak rentung dituntut keluarga](https://www.utusan.com.my/nasional/2025/02/jenazah-lima-beranak-rentung-dituntut-keluarga/) | Utusan Malaysia (news, case example only) | C: DNA identification, claiming at forensic unit |
+
+C3 and C5 (DNA identification and where to claim the body) rest on a reported case, not an official procedure; replace with a PDRM or KKM forensic source when found.
 
 ## How we used Kiro
 

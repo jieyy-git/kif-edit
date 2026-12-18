@@ -95,6 +95,18 @@ def validate(data: dict) -> tuple[list[str], list[str]]:
                 else:
                     warnings.append(f"{where}: draft, awaiting reviewer")
 
+    for card in data.get("awareness_cards", []):
+        where = f"card/{card.get('id', '?')}"
+        if not card.get("source_ids"):
+            errors.append(f"{where}: awareness card has no source")
+        for s in card.get("source_ids", []):
+            if s not in sources:
+                errors.append(f"{where}: unknown source id '{s}'")
+
+    for sid, src in sources.items():
+        if not src.get("url"):
+            warnings.append(f"source/{sid}: no URL")
+
     return errors, warnings
 
 

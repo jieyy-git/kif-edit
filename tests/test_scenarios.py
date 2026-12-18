@@ -62,3 +62,14 @@ def test_checklist_and_comparison():
     assert len(engine.checklist(sc)) == len(sc["steps"])
     rows = engine.comparison(d)
     assert len(rows) == 5 and all(len(r) == 4 for r in rows)
+
+
+def test_every_step_and_card_has_a_source_with_url():
+    d = data()
+    for sc in d["scenarios"]:
+        for step in sc["steps"]:
+            assert step["source_ids"], f"{step['id']} has no source"
+    for card in d["awareness_cards"]:
+        assert card["source_ids"], f"card {card['id']} has no source"
+    for sid, src in d["sources"].items():
+        assert src["url"].startswith("https://"), f"source {sid} has no URL"
